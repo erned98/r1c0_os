@@ -6,12 +6,12 @@ alias 4..='cd ../../../..'
 alias 5..='cd ../../../../..'
 alias h='cd ~'
 alias df='df -h -x tmpfs'
-alias du='du -h --max-depth=1 2> /dev/null | sort -h -r | head -n20'
+alias du='du -h'
 alias free='free -h'
 alias mkdir='mkdir -p'
 alias q='exit'
-alias rb='reboot'
-alias pwr='shutdown -h'
+alias rb='sudo reboot'
+alias pwr='sudo shutdown -h'
 alias qsi='inxi -Fxxxrza'
 
 ## Dotfiles
@@ -20,7 +20,6 @@ alias sn='sudoedit'
 alias g.='cd ~/.config'
 alias gc='git clone'
 alias gcm='git commit -m'
-alias ktrc='$EDITOR ~/.config/kitty/kitty.conf'
 
 if [[ -n $ZSH_VERSION ]]; then
 	alias shrc='$EDITOR ~/.zshrc'
@@ -85,21 +84,6 @@ function ex {
     done
 fi
 }
-
-## Package management
-# Pacman / Yay
-# alias s='yay -S'
-# alias sy='yay -Sy'
-# alias syu='yay -Syu'
-# alias rn='yay -Rn'
-# alias rns='yay -Rns'
-# alias ss='yay -Ss'
-# alias pw='yay -Pw'
-# alias pww='yay -Pww'
-# alias Q='pacman -Q'
-# alias ql='pacman -Q | wc -l'
-# alias si='pacman -Si'
-# alias qdtq='yay -Rns $(pacman -Qdtq)'
 
 ## APT / Nala
 alias s='sudo nala install'
